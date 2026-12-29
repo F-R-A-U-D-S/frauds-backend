@@ -89,18 +89,6 @@ The models are trained in [frauds-model](https://github.com/F-R-A-U-D-S/frauds-m
 
 Pushing to the `ec2-deployment` branch deploys to EC2 through GitHub Actions.
 
+## Demo account
 
-Test User Signup
-{
-  "name": "TestUser",
-  "username": "testuser",
-  "title": "security",
-  "employee_number": 12345,
-  "password": "test123"
-}
-
-Test User Login
-{
-  "username": "testuser",
-  "password": "test123"
-}
+The included database has a non-admin account for local testing: username `testuser`, password `test123`.
